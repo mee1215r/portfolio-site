@@ -52,6 +52,45 @@
     </section>
   </main>
 
+  <dialog class="viewer" aria-label="写真の拡大表示">
+    <div class="frame">
+      <img alt="">
+      <button type="button" class="close" aria-label="閉じる">✕</button>
+      <button type="button" class="prev" aria-label="前の写真">＜</button>
+      <button type="button" class="next" aria-label="次の写真">＞</button>
+    </div>
+  </dialog>
+  <style>
+    .viewer{border:0;padding:0;background:transparent;max-width:100vw;max-height:100vh;overflow:visible;outline:none}
+    .viewer::backdrop{background:rgba(0,0,0,.85)}
+    .viewer .frame{position:relative}
+    .viewer img{display:block;max-width:calc(100vw - 112px);max-height:88vh}
+    .viewer button{position:absolute;width:48px;height:48px;border:0;background:none;color:#fff;font-size:26px;cursor:pointer}
+    .viewer .close{left:100%;top:0}
+    .viewer .prev{right:100%;top:calc(50% - 24px)}
+    .viewer .next{left:100%;top:calc(50% - 24px)}
+  </style>
+  <script>
+    (function(){
+      var v=document.querySelector('.viewer'), big=v.querySelector('img');
+      var list=Array.prototype.slice.call(document.querySelectorAll('.diary a')), n=0;
+      function show(i){
+        n=(i+list.length)%list.length;
+        big.src=list[n].href; big.alt=list[n].querySelector('img').alt;
+      }
+      list.forEach(function(a,i){
+        a.addEventListener('click',function(e){ if(!v.showModal) return; e.preventDefault(); show(i); v.showModal(); });
+      });
+      v.querySelector('.prev').addEventListener('click',function(e){ e.stopPropagation(); show(n-1); });
+      v.querySelector('.next').addEventListener('click',function(e){ e.stopPropagation(); show(n+1); });
+      v.addEventListener('keydown',function(e){
+        if(e.key==='ArrowLeft') show(n-1);
+        if(e.key==='ArrowRight') show(n+1);
+      });
+      v.addEventListener('click',function(e){ if(e.target!==big) v.close(); });
+    })();
+  </script>
+
   <footer>
     <p>メェプル</p>
   </footer>
