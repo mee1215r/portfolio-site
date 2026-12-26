@@ -8,6 +8,13 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;500;600;700;800&family=Zen+Old+Mincho:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <style>
+    .diary{display:grid;grid-template-columns:repeat(5,1fr);gap:28px 16px;border-top:1px solid #eaeaea;padding-top:24px}
+    .diary figure{margin:0}
+    .diary img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:2px}
+    .diary figcaption{margin-top:8px;font-size:12px;letter-spacing:.08em;color:#555}
+    @media (max-width:700px){.diary{grid-template-columns:repeat(2,1fr)}}
+  </style>
 </head>
 <body>
 
@@ -17,13 +24,31 @@
   </header>
 
   <main>
-    <section style="max-width:260px;margin:0 auto">
+    <section style="max-width:1000px;margin:0 auto">
       <h2>料理日記</h2>
-      <p style="text-align:center;line-height:1.9;font-size:14px;margin-bottom:12px">家で作った料理の記録です。</p>
-      <article style="border-top:1px solid #eaeaea;padding:20px 0 16px">
-        <h3 style="margin:0 0 18px"><time datetime="2026-10-19" style="display:flex;align-items:flex-end;gap:14px;letter-spacing:.08em"><span style="font-size:44px;font-weight:700;line-height:1">19</span><span style="font-size:13px;line-height:1.7">OCTOBER 2026<br><span style="background:#ebe8e0;padding:1px 8px;font-size:11px;color:#666">MONDAY</span></span></time></h3>
-        <img src="images/ryouri-1019.jpg" alt="10月19日に作った料理" loading="lazy" style="display:block;width:100%;max-width:260px;height:auto;margin:0 auto;border-radius:2px">
-      </article>
+      <p style="text-align:center;line-height:1.9;font-size:14px;margin-bottom:20px">家で作った料理の記録です。</p>
+      <div class="diary">
+        <figure><a href="images/ryouri-1225.jpg"><img src="images/ryouri-thumb/ryouri-1225.jpg" alt="12月25日に作った料理" loading="lazy"></a><figcaption><time datetime="2026-12-25">2026.12.25 FRI</time></figcaption></figure>
+        <figure><a href="images/ryouri-1220.jpg"><img src="images/ryouri-thumb/ryouri-1220.jpg" alt="12月20日に作った料理" loading="lazy"></a><figcaption><time datetime="2026-12-20">2026.12.20 SUN</time></figcaption></figure>
+        <figure><a href="images/ryouri-1129.jpg"><img src="images/ryouri-thumb/ryouri-1129.jpg" alt="11月29日に作った料理" loading="lazy"></a><figcaption><time datetime="2026-11-29">2026.11.29 SUN</time></figcaption></figure>
+        <figure><a href="images/ryouri-1126.jpg"><img src="images/ryouri-thumb/ryouri-1126.jpg" alt="11月26日に作った料理" loading="lazy"></a><figcaption><time datetime="2026-11-26">2026.11.26 THU</time></figcaption></figure>
+        <figure><a href="images/ryouri-1123.jpg"><img src="images/ryouri-thumb/ryouri-1123.jpg" alt="11月23日に作った料理" loading="lazy"></a><figcaption><time datetime="2026-11-23">2026.11.23 MON</time></figcaption></figure>
+        <figure><a href="images/ryouri-1116.jpg"><img src="images/ryouri-thumb/ryouri-1116.jpg" alt="11月16日に作った料理" loading="lazy"></a><figcaption><time datetime="2026-11-16">2026.11.16 MON</time></figcaption></figure>
+        <figure><a href="images/ryouri-1115.jpg"><img src="images/ryouri-thumb/ryouri-1115.jpg" alt="11月15日に作った料理" loading="lazy"></a><figcaption><time datetime="2026-11-15">2026.11.15 SUN</time></figcaption></figure>
+        <figure><a href="images/ryouri-1104.jpg"><img src="images/ryouri-thumb/ryouri-1104.jpg" alt="11月4日に作った料理" loading="lazy"></a><figcaption><time datetime="2026-11-04">2026.11.4 WED</time></figcaption></figure>
+        <figure><a href="images/ryouri-1027.jpg"><img src="images/ryouri-thumb/ryouri-1027.jpg" alt="10月27日に作った料理" loading="lazy"></a><figcaption><time datetime="2026-10-27">2026.10.27 TUE</time></figcaption></figure>
+        <figure><a href="images/ryouri-1021-2.jpg"><img src="images/ryouri-thumb/ryouri-1021-2.jpg" alt="10月21日に作った料理" loading="lazy"></a><figcaption><time datetime="2026-10-21">2026.10.21 WED</time></figcaption></figure>
+        <figure><a href="images/ryouri-1021.jpg"><img src="images/ryouri-thumb/ryouri-1021.jpg" alt="10月21日に作った料理" loading="lazy"></a><figcaption><time datetime="2026-10-21">2026.10.21 WED</time></figcaption></figure>
+        <figure><a href="images/ryouri-1019.jpg"><img src="images/ryouri-thumb/ryouri-1019.jpg" alt="10月19日に作った料理" loading="lazy"></a><figcaption><time datetime="2026-10-19">2026.10.19 MON</time></figcaption></figure>
+        <figure><a href="images/ryouri-1017.jpg"><img src="images/ryouri-thumb/ryouri-1017.jpg" alt="10月17日に作った料理" loading="lazy"></a><figcaption><time datetime="2026-10-17">2026.10.17 SAT</time></figcaption></figure>
+        <figure><a href="images/ryouri-1014.jpg"><img src="images/ryouri-thumb/ryouri-1014.jpg" alt="10月14日に作った料理" loading="lazy"></a><figcaption><time datetime="2026-10-14">2026.10.14 WED</time></figcaption></figure>
+        <figure><a href="images/ryouri-0922.jpg"><img src="images/ryouri-thumb/ryouri-0922.jpg" alt="9月22日に作った料理" loading="lazy"></a><figcaption><time datetime="2026-09-22">2026.9.22 TUE</time></figcaption></figure>
+        <figure><a href="images/ryouri-0921.jpg"><img src="images/ryouri-thumb/ryouri-0921.jpg" alt="9月21日に作った料理" loading="lazy"></a><figcaption><time datetime="2026-09-21">2026.9.21 MON</time></figcaption></figure>
+        <figure><a href="images/ryouri-0920.jpg"><img src="images/ryouri-thumb/ryouri-0920.jpg" alt="9月20日に作った料理" loading="lazy"></a><figcaption><time datetime="2026-09-20">2026.9.20 SUN</time></figcaption></figure>
+        <figure><a href="images/ryouri-0905.jpg"><img src="images/ryouri-thumb/ryouri-0905.jpg" alt="9月5日に作った料理" loading="lazy"></a><figcaption><time datetime="2026-09-05">2026.9.5 SAT</time></figcaption></figure>
+        <figure><a href="images/ryouri-0806.jpg"><img src="images/ryouri-thumb/ryouri-0806.jpg" alt="8月6日に作った料理" loading="lazy"></a><figcaption><time datetime="2026-08-06">2026.8.6 THU</time></figcaption></figure>
+        <figure><a href="images/ryouri-0506.jpg"><img src="images/ryouri-thumb/ryouri-0506.jpg" alt="5月6日に作った料理" loading="lazy"></a><figcaption><time datetime="2026-05-06">2026.5.6 WED</time></figcaption></figure>
+      </div>
     </section>
   </main>
 
